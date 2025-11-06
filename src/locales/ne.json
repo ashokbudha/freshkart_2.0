@@ -1,0 +1,62 @@
+
+{
+  "nav": {
+    "home": "गृह",
+    "nutritionInfo": "पोषण जानकारी"
+  },
+  "footer": {
+    "tagline": "खेतको उत्कृष्ट उत्पादन, तपाईंको घरदैलोमा।",
+    "quickLinks": "द्रुत लिङ्कहरू",
+    "support": "समर्थन",
+    "faq": "सोधिने प्रश्नहरू",
+    "contact": "हामीलाई सम्पर्क गर्नुहोस्",
+    "shipping": "ढुवानी र फिर्ता",
+    "newsletter": "अद्यावधिक रहनुहोस्",
+    "newsletterTagline": "पछिल्लो सम्झौता र मौसमी अद्यावधिकहरूको लागि हाम्रो न्यूजलेटरको सदस्यता लिनुहोस्।",
+    "subscribe": "सदस्यता लिनुहोस्",
+    "copyright": "फार्म२मार्ट। सबै अधिकार सुरक्षित।"
+  },
+  "customerDashboard": {
+    "heroTitle": "खेतबाट सिधै, ताजापन तपाईंको घरमा।",
+    "heroSubtitle": "उत्तम गुणस्तरको उत्पादन, तपाईंको ढोकामा।",
+    "shopNow": "अब किनमेल गर्नुहोस्",
+    "filters": "फिल्टरहरू",
+    "hideFilters": "फिल्टरहरू लुकाउनुहोस्",
+    "showFilters": "फिल्टरहरू देखाउनुहोस्",
+    "sortBy": "क्रमबद्ध गर्नुहोस्",
+    "relevance": "प्रासंगिकता",
+    "priceAsc": "मूल्य: कम देखि उच्च",
+    "priceDesc": "मूल्य: उच्च देखि कम",
+    "nameAsc": "नाम: A-Z",
+    "nameDesc": "नाम: Z-A",
+    "searchingFor": "\"{query}\" को लागि खोजी गर्दै",
+    "productsFound": "{count} उत्पादनहरू फेला पर्यो",
+    "noProducts": "कुनै उत्पादन फेला परेन।",
+    "noProductsHint": "आफ्नो फिल्टर वा खोज क्वेरी समायोजन गर्ने प्रयास गर्नुहोस्।",
+    "shopByCategory": "कोटि अनुसार पसल",
+    "freshVegetables": "ताजा तरकारीहरू",
+    "all": "सबै",
+    "freshFruits": "ताजा फलफूल",
+    "specialFilters": "विशेष फिल्टरहरू",
+    "seasonalOnly": "मौसमी मात्र",
+    "cultivatedInNepal": "नेपालमा खेती गरिएको"
+  },
+  "cart": {
+    "yourCart": "तपाईंको कार्ट",
+    "emptyCart": "तपाईंको कार्ट खाली छ।",
+    "startShopping": "किनमेल सुरु गर्नुहोस्",
+    "orderSummary": "अर्डर सारांश",
+    "subtotal": "उप-कुल",
+    "deliveryFee": "वितरण शुल्क",
+    "total": "कुल",
+    "deliveryAddress": "वितरण ठेगाना",
+    "deliverySchedule": "वितरण तालिका",
+    "paymentMethod": "भुक्तानी विधि",
+    "cod": "डेलिभरीमा नगद",
+    "placeOrder": "अर्डर गर्नुहोस्"
+  },
+  "languages": {
+    "english": "English",
+    "nepali": "नेपाली"
+  }
+}

@@ -1,0 +1,62 @@
+
+{
+  "nav": {
+    "home": "Home",
+    "nutritionInfo": "Nutrition Info"
+  },
+  "footer": {
+    "tagline": "Bringing the farm's finest produce right to your doorstep.",
+    "quickLinks": "Quick Links",
+    "support": "Support",
+    "faq": "FAQ",
+    "contact": "Contact Us",
+    "shipping": "Shipping & Returns",
+    "newsletter": "Stay Updated",
+    "newsletterTagline": "Subscribe to our newsletter for the latest deals and seasonal updates.",
+    "subscribe": "Subscribe",
+    "copyright": "Farm2Mart. All rights reserved."
+  },
+  "customerDashboard": {
+    "heroTitle": "Freshness Delivered, Straight from the Farm.",
+    "heroSubtitle": "The best quality produce, right at your doorstep.",
+    "shopNow": "Shop Now",
+    "filters": "Filters",
+    "hideFilters": "Hide Filters",
+    "showFilters": "Show Filters",
+    "sortBy": "Sort by",
+    "relevance": "Relevance",
+    "priceAsc": "Price: Low to High",
+    "priceDesc": "Price: High to Low",
+    "nameAsc": "Name: A-Z",
+    "nameDesc": "Name: Z-A",
+    "searchingFor": "Searching for \"{query}\"",
+    "productsFound": "{count} products found",
+    "noProducts": "No products found.",
+    "noProductsHint": "Try adjusting your filters or search query.",
+    "shopByCategory": "Shop by Category",
+    "freshVegetables": "Fresh Vegetables",
+    "all": "All",
+    "freshFruits": "Fresh Fruits",
+    "specialFilters": "Special Filters",
+    "seasonalOnly": "Seasonal Only",
+    "cultivatedInNepal": "Cultivated in Nepal"
+  },
+  "cart": {
+    "yourCart": "Your Cart",
+    "emptyCart": "Your cart is empty.",
+    "startShopping": "Start Shopping",
+    "orderSummary": "Order Summary",
+    "subtotal": "Subtotal",
+    "deliveryFee": "Delivery Fee",
+    "total": "Total",
+    "deliveryAddress": "Delivery Address",
+    "deliverySchedule": "Delivery Schedule",
+    "paymentMethod": "Payment Method",
+    "cod": "Cash on Delivery",
+    "placeOrder": "Place Order"
+  },
+  "languages": {
+    "english": "English",
+    "nepali": "नेपाली"
+  }
+}
